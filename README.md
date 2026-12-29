@@ -23,8 +23,6 @@ That beach is my website. **[Walk along it](https://hiteshraj.com)**. You can pi
 
 Also out there: [ThreadYard](https://threadyard-cloud.saanjay-jain.workers.dev/) for cloud coding runs that come back as patches, [Constella](https://constella.saanjay-jain.workers.dev) for simulating how people respond, [Atherium](https://atherium-prod.vercel.app) for testing a post before you publish it, and [RADD](https://radd-kappa.vercel.app), a shooter that boots in your browser.
 
-[After Kade](https://github.com/hexx69/kade) is being built in the open, so you can read the code while it's still unfinished.
-
 ## What I build with
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="img/tools-still.webp"><img src="img/tools.webp" width="100%" alt="Characters rearranging into the logo of each tool. Network: Cloudflare, AWS, Kubernetes. Products: TypeScript, Next.js, Node.js, Convex. Agents: Python, MCP. Games: WebGL, three.js, WebAssembly."></picture>
