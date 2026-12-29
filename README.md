@@ -1,8 +1,8 @@
-<a href="https://hiteshraj.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/hero-still.webp"><img src="img/hero.webp" width="100%" alt="An ASCII beach at night. The sea washes the name Hitesh Raj off the sand, and it is written again."></picture></a>
+<a href="https://hiteshraj.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/hero-still.webp"><img src="img/hero.webp" width="100%" alt="Network and Loop Engineer, Bengaluru. An ASCII beach at night: the sea washes the name Hitesh Raj off the sand, and it is written again."></picture></a>
 
 I build the network underneath and the products on top: cloud systems, AI workspaces and games that run in a browser tab. By day I'm the Network Engineer at [IMAI Studio](https://imai.studio).
 
-That beach is my website, and it's live. **[Walk along it](https://hiteshraj.com)**. You can pick people up and throw them in the sea.
+That beach is my website. **[Walk along it](https://hiteshraj.com)**. You can pick people up and throw them in the sea.
 
 ## Things I've made
 
@@ -27,7 +27,7 @@ Also out there: [ThreadYard](https://threadyard-cloud.saanjay-jain.workers.dev/)
 
 ## What I build with
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="img/tools-still.webp"><img src="img/tools.webp" width="100%" alt="TypeScript, Next.js, WebGL, Python, Agents, Cloudflare, AWS, Kubernetes, Node.js and Convex, floating on ASCII waves"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="img/tools-still.webp"><img src="img/tools.webp" width="100%" alt="Characters rearranging into the logo of each tool. Network: Cloudflare, AWS, Kubernetes. Products: TypeScript, Next.js, Node.js, Convex. Agents: Python, MCP. Games: WebGL, three.js, WebAssembly."></picture>
 
 ## Say hello
 
